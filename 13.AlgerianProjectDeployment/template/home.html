@@ -1,0 +1,29 @@
+//Dont worry about html this is developed by front end engineer
+<!DOCTYPE html>
+<html>
+<body>
+    <div class='login'>
+        <h1>FWI Prediction</h1>
+        
+        <!--Main input for receiving querry to our ml -->
+        <form action ="{{url_for('predict_datapoint')}}" method ='post'>
+            <input type='text' name='Temperature' placeholder ='Temperature' required ='required' /><br>
+              <input type='text' name='RH' placeholder ='RH' required ='required' /><br>
+              <input type='text' name='Ws' placeholder ='Ws' required ='required' /><br>
+              <input type='text' name='Rain' placeholder ='Rain' required ='required' /><br>
+              <input type='text' name='FFMC' placeholder ='FFMC' required ='required' /><br>
+              <input type='text' name='DMC' placeholder ='DMC' required ='required' /><br>
+              <input type='text' name='ISI' placeholder ='ISI' required ='required' /><br>
+              <input type='text' name='Classes' placeholder ='Classes' required ='required' /><br>
+              <input type='text' name='Region' placeholder ='Region' required ='required' /><br>
+
+
+
+
+              <button type ='Submit' class='btn btn-primary btn-block btn-large'>Predict</button>
+        </from>
+    <h2>
+        The FWI Prediction Is {{results}}
+    </h2>
+</body>
+</html>                  
